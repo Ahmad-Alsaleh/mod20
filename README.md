@@ -2,7 +2,7 @@
 
 A small CLI for percent-decoding URLs and text, with an optional colorized breakdown of a URL's structure.
 
-It reads input from an argument, from `-`, or from stdin, and can also pretty-print a URL into its components — automatically enriching values it recognizes as **nested URLs**, **JWTs**, or **base64**.
+It reads input from an argument or stdin. It can also pretty-print a URL into its components, automatically enriching values it recognizes as **nested URLs**, **JWTs**, or **base64**.
 
 ## Install
 
@@ -23,9 +23,9 @@ mod20 completions <SHELL>
 
 ### Options
 
-- `-p, --pretty` — pretty-print the URL's structure with colors
-- `--no-color` — disable colored output (also honored via the `NO_COLOR` env var)
-- `-h, --help` — print help
+- `-p, --pretty` pretty-print the URL's structure with colors
+- `--no-color` disable colored output (also honored via the `NO_COLOR` env var)
+- `-h, --help` print help
 
 ## Examples
 
@@ -122,5 +122,5 @@ Pretty-print mode flags potentially risky URLs, including:
 Generate a completion script for your shell (`bash`, `zsh`, `fish`, `powershell`, `elvish`):
 
 ```bash
-$ mod20 completions zsh > _mod20
+$ mod20 completions zsh
 ```
