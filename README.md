@@ -4,10 +4,12 @@ A small CLI for percent-decoding URLs and text, with an optional colorized break
 
 It reads input from an argument or stdin. It can also pretty-print a URL into its components, automatically enriching values it recognizes as **nested URLs**, **JWTs**, or **base64**.
 
+<img width="1342" height="283" alt="image" src="https://github.com/user-attachments/assets/863d18de-1f78-4361-bcaa-1bb1a5b5c1a3" />
+
 ## Install
 
 ```bash
-cargo install --path .
+cargo install --git https://github.com/Ahmad-Alsaleh/mod20
 # or run directly during development
 cargo run -- <args>
 ```
